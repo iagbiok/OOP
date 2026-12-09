@@ -1,0 +1,11 @@
+#ifndef MODIFIER_HPP
+#define MODIFIER_HPP
+
+enum class Modifier{
+    SINGLE_ABILITY_USE,
+    RANDOM_STATUS_EACH_TURN,
+    KEEP_STATUSES,
+    NO_ABILITY_UPGRADES
+};
+
+#endif

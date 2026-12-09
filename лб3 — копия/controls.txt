@@ -1,0 +1,10 @@
+move_up w
+move_down s
+move_left a
+move_right d
+use_ability e
+switch_view v
+skip_turn q
+save_game k
+load_game l
+exit_to_menu m
